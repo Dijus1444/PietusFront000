@@ -1,4 +1,6 @@
 import React from "react";
+import { Link } from "react-router-dom";
+
 
 export const Home = () => {
     return ( 
@@ -9,7 +11,7 @@ export const Home = () => {
         <Link to="/register">
         <button>REGISTER</button>
         </Link>
-        <Link>
+        <Link to="/login">
         <button>LOGIN</button>
         </Link>
     </div>
